@@ -554,8 +554,8 @@ footer {
     .contact-form button {
         background-color: #D8C6E1
         color:#D8C6E1;
-        text-transform: none;
-        margin-left: 0;
+        text-transform:none;
+        margin-left:0;
     }
 
     .social-media {
@@ -598,6 +598,3 @@ footer {
         margin: 0;
     }
     
-
-
-}
